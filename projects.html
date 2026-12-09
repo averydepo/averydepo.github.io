@@ -233,6 +233,18 @@
         .project-card + .project-card {
             margin-top: 40px;
         }
+        /* Full-size poster display */
+.poster-gallery {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.poster-gallery .dashboard-image img {
+    height: auto;
+    object-fit: contain;
+}
     </style>
 </head>
 
@@ -402,7 +414,7 @@
 
             <h3>Explore the Poster Presentation</h3>
 
-            <div class="dashboard-gallery">
+            <div class="dashboard-gallery poster-gallery">
 
                 <a class="dashboard-image"
                    href="images/Sports Analytics- HOF Presentation.png"
